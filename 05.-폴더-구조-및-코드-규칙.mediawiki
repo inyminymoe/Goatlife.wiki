@@ -5,7 +5,7 @@ src/
  │    ├── layout/        # header/footer/sidebar 등
  │    └── ...            
  ├── lib/                # Supabase, util, helper 등
- ├── store/              # Zustand store
+ ├── store/              # Jotai store
  └── styles/             # 글로벌 CSS / 토큰
 
 
